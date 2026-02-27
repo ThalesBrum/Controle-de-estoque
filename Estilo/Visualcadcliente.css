@@ -1,0 +1,65 @@
+body {
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-image: url("../projeto1img/back.jpg");
+    color:#dddddd
+}
+.Imgcentral {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Imgcentral img {
+    width: 220px;
+    height: 220px;
+    border-radius: 40%;
+}
+a.button.Voltar {
+    background-color:rgb(86, 112, 139);
+    color: rgb(255, 255, 255);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    padding: 5px 10px;
+    text-decoration: none;
+    margin-right: 95px;
+    border-radius: 30px;
+}
+a.button {
+    background-color:rgb(86, 112, 139);
+    color: rgb(255, 255, 255);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    padding: 5px 10px;
+    text-decoration: none;
+    margin-left: 85px;
+    border-radius: 30px;
+}
+.textcliente{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+    color: rgb(255, 255, 255);
+    border: #b30404;
+}
+.textcpf{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+    color: rgb(255, 255, 255);
+    border: #b30404;
+}
+.textendereco{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+    color: rgb(255, 255, 255);
+    border: #b30404;
+}
+.botaocad{
+    font-size: 20px;
+    background-color: #1b5700;
+    color: #ffffff;
+    border-radius: 30px;
+}

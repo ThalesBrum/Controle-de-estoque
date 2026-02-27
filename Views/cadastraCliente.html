@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="../Estilo/Visualcadcliente.css">
+</head>
+<body>
+    <div class="Imgcentral">
+        <img src="../projeto1img/imgJtPerfil.PNG">
+    </div>
+    <h2>Cadastro de Clientes</h2>
+    <form id="cadastroForm" action="../Services/processaCliente.php" method="post">
+        <div class="textcliente">
+        <label>Nome*</label>
+        <input type="text" name="nomecliente" required>
+        </div>
+        <div class="textcpf">
+        <label>Cpf*</label>
+        <input type="text" name="cpfcliente" required>
+        </div>
+        <div class="textendereco">
+        <label>Endereço</label>
+        <input type="text" name="enderecocliente" required>
+        </div>
+        <br>
+        <a href="URL"><button class="botaocad">Cadastrar</button></a>
+        <br>
+    </form>
+    <br>
+    <a class="button voltar" href="../index.html">< Voltar ao Menu</a>
+    <a class="button" href="../Views/indexCliente.php">Clientes cadastrados ></a>
+    <br>
+</body>
+</html>

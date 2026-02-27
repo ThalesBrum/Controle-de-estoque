@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Computadores</title>
+    <link rel="stylesheet" href="../Estilo/Visualcadcomput.css">
+</head>
+<body>
+    <div class="Imgcentral">
+        <img src="../projeto1img/imgJtPerfil.PNG">
+    </div>
+    <h2>Cadastro de Computadores</h2>
+    <form id="cadastroForm" action="../Services/processaCadComputa.php" method="post">
+        <div class="textcomputa">
+        <label>Nome do Computador*</label>
+        <input type="text" name="nomecomputador" required>
+        </div>
+        <div class="textdescricaocomputa">
+        <label>Descrição do Computador*</label>
+        <input type="text" name="descricaocomputador" required>
+        </div>
+        <div class="textprecocomputa">
+        <label>Preço do Computador*</label>
+        <input type="decimal" name="precocomputador" required>
+        </div>
+        <br>
+        <a href="URL"><button class="botaocad">Cadastrar</button></a>
+        <br>
+    </form>
+    <br>
+    <a class="button voltar" href="../index.html">< Voltar ao Menu</a>
+    <a class="button" href="../Views/indexComputa.php">Computadores Disponiveis ></a>
+    <br>
+</body>
+</html>

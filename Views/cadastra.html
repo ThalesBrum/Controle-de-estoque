@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Smartphones</title>
+    <link rel="stylesheet" href="../Estilo/Visualcadsmart.css">
+</head>
+<body>
+    <div class="Imgcentral">
+        <img src="../projeto1img/imgJtPerfil.PNG">
+    </div>
+    <h2>Cadastro de Smartphones</h2>
+    <form id="cadastroForm" action="../Services/processaCadastro.php" method="post">
+        <div class="textnome">
+        <label>Nome do Smarpthone*</label>
+        <input type="text" name="nomesmartphone" required>
+        </div>
+        <div class="textdescricao">
+        <label>Descrição do Smartphone*</label>
+        <input type="text" name="descricaosmartphone" required>
+        </div>
+        <div class="textprecosmartphone">
+        <label>Preço do Smartphone*</label>
+        <input type="decimal" name="precosmartphone" required>
+        </div>
+        <br>
+        <a href="URL"><button id="cadastrasma" class="botaocad">Cadastrar</button></a>
+        <br>
+    </form>
+    <br>
+    <a class="button Voltar" href="../index.html">< Voltar ao Menu</a>
+    <a class="button" href="../Views/index.php">Smartphones Disponiveis ></a>
+    <br>
+    <script src="../Views/avisos.js"></script>
+</body>
+</html>
